@@ -7,16 +7,13 @@ Full-stack developer in Katy, Texas. I build AI SaaS products, dashboards and AP
 - 🗄️ **Data:** PostgreSQL, Supabase and MongoDB
 - 💼 **Open to freelance work** through Upwork
 
-## Tech stack
+## Expertise
 
-| Area | Tools |
-| --- | --- |
-| Front end | React, Next.js, TypeScript, Tailwind CSS |
-| Back end | Node.js, Python, FastAPI, REST APIs, webhooks |
-| Data | PostgreSQL, Supabase, MongoDB, Pinecone |
-| AI | OpenAI API, LangChain, RAG, AI agents |
-| Payments | Stripe |
-| Hosting | Vercel, Netlify, GitHub Actions |
+`Full-Stack Development` `SaaS Development` `MVP Development` `Web Application` `MERN Stack` `React` `Next.js` `Node.js` `TypeScript` `JavaScript` `Tailwind CSS`
+
+`AI App Development` `AI Agent Development` `AI Chatbot` `OpenAI API` `Large Language Model` `Retrieval Augmented Generation` `AI Automation`
+
+`API Integration` `REST API` `Webhooks` `Stripe Subscriptions` `Payment Integration` `PostgreSQL` `Supabase` `MongoDB` `Admin Dashboard` `Multi-Tenant SaaS`
 
 ## Featured projects
 
