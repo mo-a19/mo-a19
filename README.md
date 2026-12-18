@@ -17,14 +17,14 @@ Full-stack developer in Katy, Texas. I build AI SaaS products, dashboards and AP
 
 ## Featured projects
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [GymFlow](https://github.com/mo-a19/gymflow) · [live](https://flow-gym.netlify.app) | Gym management SaaS | React, TypeScript, Vite, Supabase |
-| [Dealership AI Backend](https://github.com/mo-a19/Dealership-AI-Backend) | Multi-tenant WhatsApp AI assistant for car dealers, with two-way webhooks | Python, FastAPI |
-| [Multi-Tenant Knowledge Assistant](https://github.com/mo-a19/LangChain-Pinecone-Multi-Tenant-Knowledge-Assistant) | Turns PDFs, images and FAQs into a private AI assistant per workspace | LangChain, Pinecone, OpenAI |
-| [AI Proposal Generator](https://github.com/mo-a19/FastAPI-Pinecone-Proposal-Generator) | Multi-tenant AI proposal writer | FastAPI, OpenAI, Pinecone |
-| [ReplyDesk](https://github.com/mo-a19/replydesk) · [live](https://mo-replydesk.netlify.app) | AI support agent with cited answers and human handoff | JavaScript |
-| [InvoiceFlow](https://github.com/mo-a19/invoiceflow) · [live](https://mo-invoiceflow.netlify.app) | AI invoice processing with checks, review queue and CSV export | JavaScript |
+| Project | What it is |
+| --- | --- |
+| [GymFlow](https://github.com/mo-a19/gymflow) · [live](https://flow-gym.netlify.app) | Gym management SaaS |
+| [Dealership AI Backend](https://github.com/mo-a19/Dealership-AI-Backend) | Multi-tenant WhatsApp AI assistant for car dealers, with two-way webhooks |
+| [Multi-Tenant Knowledge Assistant](https://github.com/mo-a19/LangChain-Pinecone-Multi-Tenant-Knowledge-Assistant) | Turns PDFs, images and FAQs into a private AI assistant per workspace |
+| [AI Proposal Generator](https://github.com/mo-a19/FastAPI-Pinecone-Proposal-Generator) | Multi-tenant AI proposal writer |
+| [ReplyDesk](https://github.com/mo-a19/replydesk) · [live](https://mo-replydesk.netlify.app) | AI support agent with cited answers and human handoff |
+| [InvoiceFlow](https://github.com/mo-a19/invoiceflow) · [live](https://mo-invoiceflow.netlify.app) | AI invoice processing with checks, review queue and CSV export |
 
 ## Work with me
 
