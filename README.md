@@ -19,6 +19,7 @@ Full-stack developer in Katy, Texas. I build AI SaaS products, dashboards and AP
 
 | Project | What it is |
 | --- | --- |
+| [SchoolHub](https://github.com/mo-a19/schoolhub) · [live](https://getschoolhub.com) | Multi-tenant school management SaaS with an AI assistant |
 | [GymFlow](https://github.com/mo-a19/gymflow) · [live](https://flow-gym.netlify.app) | Gym management SaaS |
 | [Dealership AI Backend](https://github.com/mo-a19/Dealership-AI-Backend) | Multi-tenant WhatsApp AI assistant for car dealers, with two-way webhooks |
 | [Multi-Tenant Knowledge Assistant](https://github.com/mo-a19/LangChain-Pinecone-Multi-Tenant-Knowledge-Assistant) | Turns PDFs, images and FAQs into a private AI assistant per workspace |
