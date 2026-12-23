@@ -26,6 +26,7 @@ Full-stack developer in Katy, Texas. I build AI SaaS products, dashboards and AP
 | [AI Proposal Generator](https://github.com/mo-a19/FastAPI-Pinecone-Proposal-Generator) | Multi-tenant AI proposal writer |
 | [ReplyDesk](https://github.com/mo-a19/replydesk) · [live](https://mo-replydesk.netlify.app) | AI support agent with cited answers and human handoff |
 | [InvoiceFlow](https://github.com/mo-a19/invoiceflow) · [live](https://mo-invoiceflow.netlify.app) | AI invoice processing with checks, review queue and CSV export |
+| [Callora](https://github.com/mo-a19/callora) · [live](https://mo-callora.netlify.app) | AI voice receptionist demo that answers calls in the browser and books appointments |
 | [StockDesk](https://github.com/mo-a19/stockdesk) | Inventory and purchase order app with real cost tracking, team roles and PDF orders |
 
 ## Work with me
